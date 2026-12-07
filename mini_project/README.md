@@ -147,11 +147,6 @@ python -m streamlit run app.py
 - Improved ingredient and allergen validation
 - Meal plan export as PDF
 
-## Project Status
-
-Developed as part of the TIME Generative AI project.
-
-**Developer:** Hanshika Singh
 
 ## Live Application
 
@@ -169,5 +164,3 @@ The Weekly Meal Planner is deployed and accessible online.
 - Daily calorie calculations and validation.
 - Automated grocery list generation.
 - Grocery list download.
-
-**Developer:** Hanshika Singh
