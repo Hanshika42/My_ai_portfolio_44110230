@@ -152,3 +152,22 @@ python -m streamlit run app.py
 Developed as part of the TIME Generative AI project.
 
 **Developer:** Hanshika Singh
+
+## Live Application
+
+The Weekly Meal Planner is deployed and accessible online.
+
+**[Launch Weekly Meal Planner](https://myaiportfolio44110230-jnyksvjhes2djogyimfggq.streamlit.app/)**
+
+**Project Repository:** [View Source Code](./mini_project/)
+
+**Technologies:** Python | Streamlit | Pandas | Groq API
+
+**Key Features**
+- AI-powered 7-day meal planning.
+- Vegetarian, non-vegetarian and vegan preferences.
+- Daily calorie calculations and validation.
+- Automated grocery list generation.
+- Grocery list download.
+
+**Developer:** Hanshika Singh
