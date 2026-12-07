@@ -154,8 +154,6 @@ The Weekly Meal Planner is deployed and accessible online.
 
 **[Launch Weekly Meal Planner](https://myaiportfolio44110230-jnyksvjhes2djogyimfggq.streamlit.app/)**
 
-**Project Repository:** [View Source Code](./mini_project/)
-
 **Technologies:** Python | Streamlit | Pandas | Groq API
 
 **Key Features**
