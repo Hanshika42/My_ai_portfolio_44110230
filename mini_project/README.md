@@ -1,5 +1,9 @@
 # Weekly Meal Planner & Grocery List Generator
 
+## Link 
+
+https://myaiportfolio44110230-jnyksvjhes2djogyimfggq.streamlit.app/
+
 ## Project Overview
 
 The Weekly Meal Planner is an AI-powered application that generates personalised seven-day meal plans based on dietary preferences, daily calorie limits, and the number of servings.
@@ -153,6 +157,8 @@ python -m streamlit run app.py
 The Weekly Meal Planner is deployed and accessible online.
 
 **[Launch Weekly Meal Planner](https://myaiportfolio44110230-jnyksvjhes2djogyimfggq.streamlit.app/)**
+
+https://myaiportfolio44110230-jnyksvjhes2djogyimfggq.streamlit.app/
 
 **Technologies:** Python | Streamlit | Pandas | Groq API
 
